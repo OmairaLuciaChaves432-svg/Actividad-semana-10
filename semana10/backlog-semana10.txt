@@ -1,0 +1,9 @@
+Prioridad Alta:
+1. Como ciudadano quiero reportar un bache o daño en la vía pública para que las autoridades conozcan el problema.
+2. Como veedor comunitario quiero ver un mapa con todos los reportes ciudadanos para identificar las zonas con más problemas acumulados.
+
+Prioridad Media:
+3. Como ciudadano quiero recibir una notificación por correo cuando el estado de mi reporte cambie a "En revisión" para saber que está siendo atendido.
+
+Prioridad Baja:
+4. Como administrador del sistema quiero generar un reporte en PDF con las estadísticas del mes para presentarlo en la reunión de la junta comunal.

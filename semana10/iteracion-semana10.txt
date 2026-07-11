@@ -1,0 +1,14 @@
+¿Qué 2 tareas del backlog harías primero?
+Elegiría las dos primeras historias de usuario (las de prioridad alta):
+1. Permitir que el ciudadano reporte un daño en la vía.
+2. Mostrar el mapa con todos los reportes ciudadanos.
+
+¿Por qué son las más importantes?
+Son las más importantes porque representan el núcleo de la aplicación (el Producto Mínimo Viable). Si los usuarios no pueden crear reportes primero, las demás funciones (como el envío de correos o las estadísticas) no tendrán datos con los qué trabajar. El mapa aporta el valor inmediato para la comunidad.
+
+¿Qué significa para ti que una tarea esté "terminada"?
+Para considerar que una de estas tareas está realmente terminada, debe cumplir con los siguientes 3 criterios:
+
+- El código funciona correctamente y no muestra errores de ejecución.
+- La funcionalidad fue probada y hace exactamente lo que dice la historia de usuario.
+- Los cambios fueron guardados localmente y se hizo el registro (commit) en Git.

@@ -1,0 +1,10 @@
+¿Qué evento activa el flujo?
+El flujo se activa de forma automática cuando un ciudadano registra un nuevo reporte de daño o bache en la plataforma de veeduría.
+
+¿Qué mensaje se enviaría a Telegram?
+Se enviaría un mensaje claro y directo al grupo de coordinadores o veedores comunitarios:
+"🚨 ¡Atención! Se ha registrado un nuevo reporte ciudadano en el sistema. Por favor, revisar la plataforma para validar los detalles de la incidencia."
+
+¿Qué información no debería enviarse por seguridad?
+Por motivos de seguridad y privacidad, nunca deben enviarse en el mensaje de Telegram los datos personales del ciudadano que reportó, 
+tales como: su nombre completo, número de cédula (documento de identidad), dirección exacta de su domicilio, número telefónico o contraseñas.
